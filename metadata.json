@@ -1,0 +1,4 @@
+{
+  "name": "WhatsApp Connections Manager",
+  "description": "A frontend-only application to manage WhatsApp phone connections with local storage persistence, filtering, and pagination."
+}
